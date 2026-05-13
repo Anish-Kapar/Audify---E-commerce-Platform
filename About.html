@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap");
+        @import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Spartan", sans-serif;
+        }
+
+        /* Header Start */
+
+  #header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: black;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+  }
+  
+  #navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  #navbar li {
+    list-style: none;
+    padding: 0 20px;
+  }
+  
+  #navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color:  #E3E6F3;
+    transition: 0.3s ease;
+  }
+  #navbar li i{
+    cursor: pointer;
+  }
+  #navbar li i:hover{
+    color: #4182d1;
+  }
+  
+  #navbar li a:hover {
+    color: #4182d1;
+  }
+  
+  #menu-toggle {
+    display: none;
+    cursor: pointer;
+    padding-left: 90%;
+  }
+  
+  #menu-toggle i {
+    font-size: 24px;
+    color: E3E6F3;
+  }
+  
+  @media (max-width: 768px) {
+    #navbar {
+      display: none; 
+      flex-direction: column;
+      position: absolute;
+      top: 70px;
+      left: 0;
+      width: 100%;
+      background: black;
+      padding: 10px 0;
+      z-index: 999;
+    }
+  
+    #navbar li {
+      padding: 10px 0;
+      text-align: center;
+    }
+  
+    #navbar.show {
+      display: flex; 
+    }
+  
+    #menu-toggle {
+      display: block;
+      padding-left: 90%;
+    }
+  }
+
+        .container {
+            width: 100%;
+            height: 100%;
+        }
+
+        .container img {
+            width: 100%;
+        }
+
+        .text1 {
+            margin: 0%;
+            width: 100%;
+            height: auto;
+            background-color: black;
+            color: white;
+            font-size: larger;
+            margin-top: -5px;
+            text-transform: uppercase;
+        }
+
+        .text1 p {
+            line-height: 5vh;
+            font-size: 20px;
+            text-transform: capitalize;
+        }
+
+        .sub1 {
+            width: 80%;
+        }
+
+        .text2 {
+            margin: 0%;
+            width: 100%;
+            height: auto;
+            background-color: black;
+            color: white;
+            font-size: 25px;
+            margin-top: -5px;
+            padding-top: 5%;
+            text-transform: uppercase;
+        }
+
+        .text2 p {
+            line-height: 5vh;
+            font-size: 30px;
+            text-transform: capitalize;
+        }
+
+        .sub2 {
+            width: 80%;
+        }
+
+        .responsive{
+            display: flex;
+            /* flex-wrap: wrap; */
+        }
+        .responsive .text1{
+            width: 50%;
+            padding: auto;
+        }
+        .responsive .world{
+            margin-top: -2%;
+            width: 50%;
+            height: 100%;
+            background-color: black;
+        }
+
+
+
+        footer {
+    background-color: #f1f1f1;
+    padding: 10px 0;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 0 20px;
+    flex-wrap: wrap;
+  }
+  
+  .footer-section {
+    flex: 1 1 30%;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 300px;
+  }
+  
+  .footer-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-align: left;
+    margin-left: -1px;
+  }
+  
+  .footer-section ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li {
+    margin-bottom: 10px;
+  }
+  
+  .footer-section ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+  }
+  
+  .footer-section ul li a:hover {
+    color: #007bff;
+  }
+  
+  .footer-section p {
+    font-size: 0.9rem;
+    color: #555;
+  }
+  
+  .social-icons a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.2rem;
+    margin-right: 10px;
+    display: inline-block;
+  }
+  
+  .social-icons a:hover {
+    color: #007bff;
+  }
+  
+  /* Media queries for responsiveness */
+  @media (max-width: 768px) {
+    .footer-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .footer-section {
+      max-width: 100%; 
+      margin-bottom: 20px;
+    }
+  
+    .footer-section h3 {
+      text-align: center;
+    }
+  
+    .social-icons {
+      text-align: center;
+    }
+  
+    .footer-bottom {
+      text-align: center;
+      padding-top: 10px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .footer-section h3 {
+      font-size: 1.2rem;
+    }
+  
+    .footer-section p, .footer-section ul li a {
+      font-size: 0.8rem;
+    }
+  
+    .social-icons a {
+      font-size: 1rem;
+    }
+  }
+  
+    </style>
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="#">
+          <img
+            src="images/finallogo.svg"
+            class="logo"
+            alt=""
+            style="width: 40px; height: 40px"
+          />
+        </a>
+        <div id="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+        <div>
+          <ul id="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#product1">Shop</a></li>
+            <li><a href="#update-news">Blog</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><i class="fa-solid fa-magnifying-glass"></i></li>
+            <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            <li id="uname"><a href="login.html"><i class="fas fa-user"></i> Login</a></li>
+          </ul>
+        </div>
+      </section>
+
+    <div class="container">
+        <img src="images/About_us_banner.webp" alt="">
+
+        <div class="text1">
+            <center>
+                <h1>
+                    Beyerdynamics set sail in 2014 <br> <br>
+
+                </h1>
+                <div class="sub1">
+                    <p>During one of their many explorations, our founders <span style="font-weight: 800;">Aman Gupta
+                        </span> and <span style="font-weight: 800;">Sameer Mehta </span> discovered that the dopest
+                        people of our land were in search of <span
+                            style="font-weight: 800; color: rgb(180, 10, 10);">affordable, durable and ultra fashionable
+                        </span> audio products to groove to. Thus, in 2014, they kickstarted a great voyage in Indian
+                        consumer waters.
+
+                    </p>
+                </div>
+            </center>
+        </div>
+
+        <div class="text2">
+            <center>
+                <h1>
+                    The aim of this journey?
+                    <br>
+
+                </h1>
+                <div class="sub2">
+                    <p>
+                        <br>
+                        Self discovery as an Indian, <br> <span
+                            style="font-weight: 200; font-size: larger; color: red; font-family: Cedarville Cursive ;">
+                            offcourse </span>
+                    </p>
+                </div>
+            </center>
+        </div>
+
+        <div class="banner2">
+            <img src="images/It_s_You.webp" alt="">
+        </div>
+
+        <div class="text2">
+            <center>
+                <h1>
+                    Who or what is a Byer, you ask?
+                    <br>
+
+                </h1>
+                <div class="sub2">
+                    <p>
+                        <br>
+                        It's You! <br> <span
+                            style="font-weight: 200; font-size: larger; color: red; font-family: Cedarville Cursive ;">
+                            each one of you ! </span>
+
+                    </p>
+                    <br><br><br>
+
+                </div>
+            </center>
+        </div>
+
+        <div class="responsive">
+            <div class="text1">
+                <br><br><br><br>
+                <h1 style="color: red;">Sailing across the
+                    <br>nation and beyond
+                    <br><br>
+                </h1>
+                <p>
+                    Every boAthead out there is our anchor! Their love and support
+                    <br>inspires us to never back down, even in turbulent waters and
+                    <br>stormy seas.
+                    <br><br>No wonder then, that we've sailed from strength to strength, even
+                    <br>in a year like 2020.
+
+                </p>
+            </div>
+
+            <div class="world">
+                <img src="images/Sailing_across_the_nation_and_beyond.webp" alt="" style="width: 100%; height: 100%;">
+            </div>
+
+        </div>
+
+
+        <div class="text1">
+            <center>
+                <h1>What's next?
+                    <br>
+                </h1>
+                <p>
+                    ll that has happened to us is overwhelming, yes, but it pushes us to do more, be <br>
+                    more and make more products that you can use to jazz up your lifestyle.
+
+                    <br><br>So, in 2021, we've started to fearlessly rock in India with a range of products that free-
+                    <br>spirited Indians like you can truly call your own!
+
+                </p>
+                </p>
+        </div>
+        </center>
+    </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-container">
+          <div class="footer-section about">
+            <h3>About Us</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Necessitatibus a facere mollitia soluta tenetur esse! Earum quas
+              nostrum hic similique!
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-section support">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Help</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section shop">
+            <h3>Shop</h3>
+            <ul>
+              <li><a href="#">Headphones</a></li>
+              <li><a href="#">Earbuds</a></li>
+              <li><a href="#">Speakers</a></li>
+              <li><a href="#">Laptops</a></li>
+            </ul>
+          </div>
+          <div class="footer-section contact">
+            <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-phone"></i> +91 124 567 8900</p>
+            <p><i class="fas fa-envelope"></i> knowmore@email.com</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <center><p>&copy; 2024 Electronics. All Rights Reserved.</p></center>
+        </div>
+      </footer>
+  
+
+</body>
+
+</html>

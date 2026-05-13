@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedded Animation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+
+@import url("https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Spartan", sans-serif;
+        }
+
+
+        /* Header Start */
+
+  #header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: #E3E6F3;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+  }
+  
+  #navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  #navbar li {
+    list-style: none;
+    padding: 0 20px;
+  }
+  
+  #navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+    transition: 0.3s ease;
+  }
+  #navbar li i{
+    cursor: pointer;
+  }
+  #navbar li i:hover{
+    color: #4182d1;
+  }
+  
+  #navbar li a:hover {
+    color: #4182d1;
+  }
+  
+  #menu-toggle {
+    display: none;
+    cursor: pointer;
+    padding-left: 90%;
+  }
+  
+  #menu-toggle i {
+    font-size: 24px;
+    color: black;
+  }
+  
+  @media (max-width: 768px) {
+    #navbar {
+      display: none; 
+      flex-direction: column;
+      position: absolute;
+      top: 70px;
+      left: 0;
+      width: 100%;
+      background: #E3E6F3;
+      padding: 10px 0;
+      z-index: 999;
+    }
+  
+    #navbar li {
+      padding: 10px 0;
+      text-align: center;
+    }
+  
+    #navbar.show {
+      display: flex; 
+    }
+  
+    #menu-toggle {
+      display: block;
+      padding-left: 90%;
+    }
+  }
+
+        iframe {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            width: 100%; 
+            height: 65vh; 
+        }
+
+        #home{
+            justify-content: center;
+
+            opacity: 0;                                                 /* shuru mai transparent */
+            transition: opacity 1s ease-in-out;
+
+            cursor: pointer;
+            margin-top: 20%;
+            margin-left: 43%;
+            margin-right: 40%;
+            border: 0px;
+            color: white;
+            background-color:rgb(82, 167, 242);
+            font-size: large ;
+            border-radius: 30px;
+            padding: 1%;
+            position: fixed;
+            /* padding-left: 35px;
+            padding-right: 35px; */
+        }
+        #home:hover {
+            border: none;
+            color: aliceblue;
+            background-color: rgb(59, 148, 225);
+            transition: 0.4s;   
+        }
+
+
+    
+        
+    </style>
+</head>
+<body>
+
+    <section id="header">
+        <a href="#">
+          <img
+            src="images/finallogo.svg"
+            class="logo"
+            alt=""
+            style="width: 40px; height: 40px"
+          />
+        </a>
+        <div id="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+        <div>
+          <ul id="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#product1">Shop</a></li>
+            <li><a href="#update-news">Blog</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><i class="fa-solid fa-magnifying-glass"></i></li>
+            <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            <li id="uname"><a href="login.html"><i class="fas fa-user"></i> Login</a></li>
+          </ul>
+        </div>
+      </section>
+
+
+
+<div id="iframeContainer">
+    <iframe id="animationIframe" src="https://lottie.host/embed/d797d07d-958b-425d-8a74-b3ba64d02e13/vDEloUz1Qz.lottie" frameborder="0" allow="autoplay"></iframe>
+</div>
+<button id="home" onclick="linkToPage()">Continue Shopping <i class="fa-solid fa-arrow-right"></i></button>
+
+
+
+<script>
+    
+    var blockAfterTime = 2300;
+    function blockAnimation() {
+        document.getElementById('iframeContainer').style.display = 'none'; 
+    }
+    setTimeout(blockAnimation, blockAfterTime);
+
+
+
+    function showButton() {
+        var button = document.getElementById('home');
+        button.style.display = 'block'; 
+        setTimeout(function() {
+            button.style.opacity = 1; 
+        }, 50); 
+    }
+    setTimeout(showButton, 2500);
+
+    function linkToPage() {
+        window.location.href = 'index.html';
+    }
+</script>
+
+</body>
+</html>

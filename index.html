@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audify</title>
+    <link rel="stylesheet" href="style.css" />    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+  </head>
+  <body>
+    <section id="header">
+      <a href="#" style="text-decoration: none;">
+        <img
+          src="images/finallogo.svg"
+          class="logo"
+          alt=""
+          style="width: 40px; height: 40px; vertical-align:bottom"
+        />
+        <span style="font-weight: 700; font-size: 1.2rem; color: #000000;">Audify</span>
+      </a>
+      <div id="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+      <div>
+        <ul id="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#product1">Shop</a></li>
+          <li><a href="#update-news">Blog</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><i class="fa-solid fa-magnifying-glass"></i></li>
+          <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+          <li id="uname"><a href="login.html"><i class="fas fa-user"></i> Login</a></li>
+        </ul>
+      </div>
+    </section>
+    
+
+    <section id="hero">
+      <h4>Trade-in-offer</h4>
+      <h2>Super value deals</h2>
+      <h1>On all products</h1>
+      <p>Save more with coupons & up to 50% off!</p>
+      <button>Shop Now</button>
+    </section>
+
+    <h3>Shop By Categories</h3>
+    <section id="feature" class="section-p1">
+      <div class="fe-box">
+        <img src="images/tws.jpg" alt="true wireless earbuds" />
+        <h6>True Wireless Earbuds</h6>
+      </div>
+
+      <div class="fe-box">
+        <img src="images/ptron.jpg" alt="Neckbands" />
+        <h6>Neckbands</h6>
+      </div>
+
+      <div class="fe-box">
+        <img src="images/Smartwatch.jpg" alt="Smartwatch" />
+        <h6>Smart Watches</h6>
+      </div>
+
+      <div class="fe-box">
+        <img src="images/HeadphonesWireless.jpg" alt="true wireless earbuds" />
+        <h6>Wireless Headphones</h6>
+      </div>
+
+      <div class="fe-box">
+        <img src="images/Soundbars.jpg" alt="true wireless earbuds" />
+        <h6>Soundbars</h6>
+      </div>
+
+      <div class="fe-box">
+        <img src="images/Speakers.jpg" alt="true wireless earbuds" />
+        <h6>Speakers</h6>
+      </div>
+    </section>
+
+    <section id="product1" class="section-p1">
+      <h2>Featured Products</h2>
+      <p>Latest Collection with New Modern Designs</p>
+      <div class="procontainer">
+        <div class="pro" onclick="linkToPage1()">
+          <img src="images/HeadphonesWireless.jpg" alt="" id="prod1"/>
+          <div class="desflex">
+            <div class="des">
+              <span>boAt</span>
+              <h5>boAt Nirvana ion</h5>
+              <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h4>₹1499</h4>
+            </div>
+            <div class="cart">
+              <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pro" onclick="linkToPage2()">
+          <img src="images/products/beyerdynamic-amiron-home.webp" alt="" id="prod2" />
+          <div class="desflex">
+            <div class="des">
+              <span>Apple</span>
+              <h5>Watch Series </h5>
+              <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h4>₹1999</h4>
+            </div>
+            <div class="cart">
+              <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pro" onclick="linkToPage3()">
+          <img src="images/products/gaming-headset-beyerdynamic-perspective_transparent.webp" alt="" id="prod3"/>
+          <div class="desflex">
+            <div class="des">
+              <span>Sony</span>
+              <h5>Amiron</h5>
+              <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h4>₹2499</h4>
+            </div>
+            <div class="cart">
+              <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pro" onclick="linkToPage4()">
+          <img src="images/products/amiron-300.webp" alt="" id="prod4"/>
+          <div class="desflex">
+            <div class="des">
+              <span>boAt</span>
+              <h5>Amiron wireless</h5>
+              <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h4>₹999</h4>
+            </div>
+            <div class="cart">
+              <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pro" onclick="linkToPage1()">
+          <img src="images/products/black-grey-perspective_transparent.webp" alt="" id="prod5"/>
+          <div class="desflex">
+            <div class="des">
+              <span>boAt</span>
+              <h5>Amiron Sound Bass</h5>
+              <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h4>₹3499</h4>
+            </div>
+            <div class="cart">
+              <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pro" onclick="linkToPage2()">
+          <img src="images/products/pro-perspective_transparent.webp" alt="" id="prod6"/>
+          <div class="desflex">
+            <div class="des">
+              <span>Realme</span>
+              <h5>Perspective</h5>
+              <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h4>₹599</h4>
+            </div>
+            <div class="cart">
+              <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pro" onclick="linkToPage3()">
+          <img src="images/products/beyerdynamic-amiron-home.webp" alt="" id="prod7"/>
+          <div class="desflex">
+            <div class="des">
+              <span>Samsung</span>
+              <h5>Beyerdynamics</h5>
+              <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h4>₹4999</h4>
+            </div>
+            <div class="cart">
+              <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pro" onclick="linkToPage4()">
+          <img src="images/products/copper-perspective_transparent.webp" alt="" id="prod8" />
+          <div class="desflex">
+            <div class="des">
+              <span>Xiaomi</span>
+              <h5>Amiron wireless copper</h5>
+              <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h4>₹1699</h4>
+            </div>
+            <div class="cart">
+              <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="banner" class="section-m1">
+      <h4>Repair Services</h4>
+      <h2>Up to <span>70% Off</span> - All Products and Accessories</h2>
+      <button class="normal">Explore More</button>
+    </section>
+
+    <section class="update-news" id="update-news">
+      <div class="up-center-text">
+        <h2>News and Updates</h2>
+      </div>
+
+      <div class="container">
+        <div class="news-item">
+          <img src="images/blog/blogimage1.png" alt="" />
+          <h5>25 August 2024</h5>
+          <h4>Exciting Summer Sale Kicks Off!</h4>
+          <p>
+            Don't miss our exclusive summer sale with amazing discounts on all
+            products. Get up to 50% off on selected items!
+          </p>
+          <h6>Continue Reading...</h6>
+        </div>
+
+        <div class="news-item">
+          <img src="images/blog/blogimage2.png" alt="" />
+          <h5>25 August 2024</h5>
+          <h4>New Arrivals: Latest Gadgets!</h4>
+          <p>
+            Check out the newest additions to our store. From smartwatches to
+            wireless headphones, we've got something for everyone.
+          </p>
+          <h6>Continue Reading...</h6>
+        </div>
+
+        <div class="news-item">
+          <img src="images/blog/tradein.jpg" alt="" />
+          <h5>25 August 2024</h5>
+          <h4>Tech Upgrade: Trade-In Program!</h4>
+          <p>
+            Looking to upgrade your tech? Take advantage of our trade-in program
+            and save on your next purchase!
+          </p>
+          <h6>Continue Reading...</h6>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section-p1 section-m1">
+      <div class="newstext">
+        <h4>Sign Up For Newsletters</h4>
+        <p>
+          Get E-mail updates about our latest shop and
+          <span>special offers.</span>
+        </p>
+      </div>
+      <div class="form">
+        <input type="text" placeholder="Your email address" />
+        <button class="normal">Sign Up</button>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-section about">
+          <h3>About Us</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Necessitatibus a facere mollitia soluta tenetur esse! Earum quas
+            nostrum hic similique!
+          </p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-section support">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section shop">
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="#">Headphones</a></li>
+            <li><a href="#">Earbuds</a></li>
+            <li><a href="#">Speakers</a></li>
+            <li><a href="#">Laptops</a></li>
+          </ul>
+        </div>
+        <div class="footer-section contact">
+          <h3>Contact Us</h3>
+          <p><i class="fa-solid fa-phone"></i> +91 124 567 8900</p>
+          <p><i class="fas fa-envelope"></i> knowmore@email.com</p>
+          <p>
+            <a href="https://www.google.com/maps/place/Chitkara+University/@30.5160865,76.6572029,17z/data=!3m1!4b1!4m6!3m5!1s0x390fc32344a6e2d7:0x81b346dee91799ca!8m2!3d30.5160865!4d76.6597778!16s%2Fm%2F04zzz06?entry=ttu&g_ep=EgoyMDI0MTAyMC4xIKXMDSoASAFQAw%3D%3D" target="_blank" title="Find us on Google Maps" class="map-link">
+              <i class="fas fa-map-marker-alt"></i> Find us on Maps
+            </a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <center><p>&copy; 2024 Electronics. All Rights Reserved.</p></center>
+      </div>
+    </footer>
+
+    <a href="#" id="backToTop" title="Back to Top"
+      ><i class="fa-solid fa-chevron-up"></i
+    ></a>
+
+
+    <script>
+       function linkToPage1() {
+        window.location.href = 'product1.html';
+    }
+       function linkToPage2() {
+        window.location.href = 'product2.html';
+    }
+       function linkToPage3() {
+        window.location.href = 'product3.html';
+    }
+       function linkToPage4() {
+        window.location.href = 'product4.html';
+    }
+
+
+    const menuToggle = document.getElementById('menu-toggle');
+    const navbar = document.getElementById('navbar');
+
+    menuToggle.addEventListener('click', () => {
+      navbar.classList.toggle('show');
+    });
+
+    </script>
+  </body>
+</html>
